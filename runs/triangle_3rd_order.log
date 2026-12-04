@@ -1,0 +1,6 @@
+Phi=0.00pi np=1  diag -3.9962 (-4.0000)  |hop| 5.9969 (6.0000)  maxdiff 0.0038
+Phi=0.00pi np=2  diag +4.0037 (+4.0000)  |hop| 6.0031 (6.0000)  maxdiff 0.0037
+Phi=0.25pi np=1  diag -2.8247 (-2.8284)  |hop| 5.9978 (6.0000)  maxdiff 0.0038
+Phi=0.25pi np=2  diag +2.8321 (+2.8284)  |hop| 6.0022 (6.0000)  maxdiff 0.0038
+Phi=0.50pi np=1  diag +0.0038 (+0.0000)  |hop| 6.0000 (6.0000)  maxdiff 0.0038
+Phi=0.50pi np=2  diag +0.0037 (+0.0000)  |hop| 6.0000 (6.0000)  maxdiff 0.0037
